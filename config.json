@@ -1,0 +1,10 @@
+{
+    "scan_timeout": 0.5,
+    "max_threads": 10,
+    "default_scan": "UDP",
+    "banner_grabbing": true,
+    "vulnerability_detection": true,
+    "ai_provider": "Ollama",
+    "openai_api_key": "",
+    "ollama_model": "llama3"
+}
